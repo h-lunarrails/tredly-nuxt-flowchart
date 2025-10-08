@@ -8,11 +8,12 @@
     "start": "nuxt start"
   },
   "dependencies": {
-    "nuxt": "latest",
     "lucide-vue-next": "latest",
+    "nuxt": "latest",
     "vue": "latest"
   },
   "devDependencies": {
+    "@nuxtjs/i18n": "^10.1.0",
     "@nuxtjs/tailwindcss": "latest",
     "autoprefixer": "latest",
     "postcss": "latest",

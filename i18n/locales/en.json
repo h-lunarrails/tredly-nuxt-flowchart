@@ -1,0 +1,48 @@
+{
+  "hero": {
+    "title": "Email, Reimagined for Slack & Teams",
+    "subtitle": "Stay in your flow. Let AI handle your inbox."
+  },
+  "loop": "Continuous flow — no inbox needed",
+  "steps": {
+    "1": {
+      "title": "Start in Slack",
+      "desc": "Compose a message as usual",
+      "benefit": "No context switching",
+      "details": [
+        "Type to your teammate or channel",
+        "Mention recipients if external"
+      ]
+    },
+    "2": {
+      "title": "Ask AI to draft",
+      "desc": "Turn your message into an email",
+      "benefit": "AI-powered drafting",
+      "details": [
+        "Keeps tone and intent",
+        "Adds subject and signature"
+      ]
+    },
+    "3": {
+      "title": "Review in-thread",
+      "desc": "Preview and edit without leaving",
+      "benefit": "One inline thread",
+      "details": [
+        "Approve or tweak",
+        "Attach files if needed"
+      ]
+    },
+    "4": {
+      "title": "Send without switching",
+      "desc": "Delivery as real email",
+      "benefit": "Stays in chat",
+      "details": [
+        "Tredly sends as email",
+        "Never leave your chat app"
+      ]
+    }
+  },
+  "cta": {
+    "lang": "Language"
+  }
+}

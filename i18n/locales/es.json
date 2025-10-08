@@ -1,0 +1,48 @@
+{
+  "hero": {
+    "title": "Email, reinventado para Slack y Teams",
+    "subtitle": "Sigue en tu flujo. Deja que la IA gestione tu bandeja."
+  },
+  "loop": "Flujo continuo — sin bandeja de entrada",
+  "steps": {
+    "1": {
+      "title": "Empieza en Slack",
+      "desc": "Redacta el mensaje como siempre",
+      "benefit": "Sin cambiar de contexto",
+      "details": [
+        "Escribe a tu compañero o canal",
+        "Menciona destinatarios externos si hace falta"
+      ]
+    },
+    "2": {
+      "title": "Pide a la IA un borrador",
+      "desc": "Convierte tu mensaje en un email",
+      "benefit": "Redacción con IA",
+      "details": [
+        "Mantiene el tono e intención",
+        "Añade asunto y firma"
+      ]
+    },
+    "3": {
+      "title": "Revisa en el hilo",
+      "desc": "Previsualiza y edita sin salir",
+      "benefit": "Todo en un único hilo",
+      "details": [
+        "Aprueba o ajusta",
+        "Adjunta archivos si hace falta"
+      ]
+    },
+    "4": {
+      "title": "Envía sin cambiar",
+      "desc": "Entrega como email real",
+      "benefit": "Todo desde el chat",
+      "details": [
+        "Tredly envía como email",
+        "No salgas del chat"
+      ]
+    }
+  },
+  "cta": {
+    "lang": "Idioma"
+  }
+}

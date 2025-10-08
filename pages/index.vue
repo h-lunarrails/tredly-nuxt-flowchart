@@ -7,8 +7,9 @@
           <Sparkles class="w-5 h-5" />
           <span>Tredly</span>
         </div>
-        <h1 class="mb-3">Email, Reimagined for Slack & Teams</h1>
-        <p class="text-muted-foreground">Stay in your flow. Let AI handle your inbox.</p>
+        <LangSwitcher class="mb-4" />
+        <h1 class="mb-3">{{ $t('hero.title') }}</h1>
+        <p class="text-muted-foreground">{{ $t('hero.subtitle') }}</p>
       </div>
 
       <!-- Flowchart -->
@@ -20,7 +21,7 @@
             title="Start in Slack/Teams"
             description="Open your chat app and interact with Tredly like a teammate"
             icon-color="bg-blue-500"
-            benefit="No context switching"
+             :benefit="$t('steps.1.benefit')"
           >
             <template #icon>
               <MessageSquare class="w-6 h-6" />
@@ -36,7 +37,7 @@
             title="Compose Message"
             description="AI drafts polished, professional emails for you to review"
             icon-color="bg-purple-500"
-            benefit="AI-powered drafting"
+             :benefit="$t('steps.2.benefit')"
             :details="[
               'Tell Tredly what to say',
               'Review & approve draft',
@@ -80,8 +81,8 @@
             benefit="Seamless flow"
             :details="[
               'Type in Slack/Teams',
-              'Tredly sends as email',
-              'Never leave your chat app'
+              $t('steps.4.details.0'),
+              $t('steps.4.details.1')
             ]"
           >
             <template #icon>
@@ -97,7 +98,7 @@
             title="Start in Slack/Teams"
             description="Open your chat app and interact with Tredly like a teammate"
             icon-color="bg-blue-500"
-            benefit="No context switching"
+             :benefit="$t('steps.1.benefit')"
           >
             <template #icon>
               <MessageSquare class="w-6 h-6" />
@@ -113,7 +114,7 @@
             title="Compose Message"
             description="AI drafts polished, professional emails for you to review"
             icon-color="bg-purple-500"
-            benefit="AI-powered drafting"
+             :benefit="$t('steps.2.benefit')"
             :details="[
               'Tell Tredly what to say',
               'Review & approve draft',
@@ -157,8 +158,8 @@
             benefit="Seamless flow"
             :details="[
               'Type in Slack/Teams',
-              'Tredly sends as email',
-              'Never leave your chat app'
+              $t('steps.4.details.0'),
+              $t('steps.4.details.1')
             ]"
           >
             <template #icon>
@@ -172,7 +173,7 @@
       <div class="mt-10 flex justify-center">
         <div class="flex items-center gap-3 bg-gradient-to-r from-blue-600 to-purple-600 text-white px-8 py-3.5 rounded-full shadow-lg">
           <RefreshCw class="w-5 h-5" />
-          <span>Continuous flow — no inbox needed</span>
+          <span>{{ $t('loop') }}</span>
         </div>
       </div>
     </div>
