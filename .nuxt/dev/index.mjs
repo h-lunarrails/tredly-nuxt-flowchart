@@ -1895,15 +1895,15 @@ _t7vYR53OISZcrW1ZxDW7KzdiPBbA5Dvst5RLcQvfj_M
 const assets = {
   "/index.mjs": {
     "type": "text/javascript; charset=utf-8",
-    "etag": "\"1a75c-Ok/D0eaLqfr6OjL0Cyc8Cwnao+Q\"",
-    "mtime": "2025-10-08T17:09:01.711Z",
-    "size": 108380,
+    "etag": "\"1a895-3WeeFJoofSM1SsVlh/K/NzSqYdk\"",
+    "mtime": "2025-10-08T17:25:57.049Z",
+    "size": 108693,
     "path": "index.mjs"
   },
   "/index.mjs.map": {
     "type": "application/json",
     "etag": "\"648a0-MTnPRW6DGlD6/P8LjM+7T0IHjZw\"",
-    "mtime": "2025-10-08T17:09:01.711Z",
+    "mtime": "2025-10-08T17:25:57.049Z",
     "size": 411808,
     "path": "index.mjs.map"
   }
@@ -2769,37 +2769,37 @@ var hero$1 = {
 var loop$1 = "Continuous flow — no inbox needed";
 var steps$1 = {
 	"1": {
-		title: "Start in Slack",
-		desc: "Compose a message as usual",
+		title: "Start in Slack/Teams",
+		desc: "Open your chat app and interact with Tredly like a teammate",
 		benefit: "No context switching",
 		details: [
-			"Type to your teammate or channel",
-			"Mention recipients if external"
 		]
 	},
 	"2": {
-		title: "Ask AI to draft",
-		desc: "Turn your message into an email",
+		title: "Compose Message",
+		desc: "AI drafts polished, professional emails for you to review",
 		benefit: "AI-powered drafting",
 		details: [
-			"Keeps tone and intent",
-			"Adds subject and signature"
+			"Tell Tredly what to say",
+			"Review & approve draft",
+			"Send automatically"
 		]
 	},
 	"3": {
-		title: "Review in-thread",
-		desc: "Preview and edit without leaving",
-		benefit: "One inline thread",
+		title: "Receive Replies",
+		desc: "Incoming emails appear directly in your Slack or Teams chat",
+		benefit: "Auto-organized",
 		details: [
-			"Approve or tweak",
-			"Attach files if needed"
+			"Ongoing thread → same conversation",
+			"New topic → new thread"
 		]
 	},
 	"4": {
-		title: "Send without switching",
-		desc: "Delivery as real email",
-		benefit: "Stays in chat",
+		title: "Keep the Conversation Going",
+		desc: "Reply directly in chat, Tredly handles the rest automatically",
+		benefit: "Seamless flow",
 		details: [
+			"Type in Slack/Teams",
 			"Tredly sends as email",
 			"Never leave your chat app"
 		]
@@ -2831,39 +2831,39 @@ var hero = {
 var loop = "Flujo continuo — sin bandeja de entrada";
 var steps = {
 	"1": {
-		title: "Empieza en Slack",
-		desc: "Redacta el mensaje como siempre",
-		benefit: "Sin cambiar de contexto",
+		title: "Empieza en Slack/Teams",
+		desc: "Abre tu aplicación de chat e interactúa con Tredly como si fuera un compañero",
+		benefit: "Sin cambio de app",
 		details: [
-			"Escribe a tu compañero o canal",
-			"Menciona destinatarios externos si hace falta"
 		]
 	},
 	"2": {
-		title: "Pide a la IA un borrador",
-		desc: "Convierte tu mensaje en un email",
+		title: "Redacta el mensaje",
+		desc: "La IA crea correos profesionales y pulidos para que los revises",
 		benefit: "Redacción con IA",
 		details: [
-			"Mantiene el tono e intención",
-			"Añade asunto y firma"
+			"Dile a Tredly qué quieres decir",
+			"Revisa y aprueba el borrador",
+			"Envío automático"
 		]
 	},
 	"3": {
-		title: "Revisa en el hilo",
-		desc: "Previsualiza y edita sin salir",
-		benefit: "Todo en un único hilo",
+		title: "Recibe las respuestas",
+		desc: "Los correos entrantes aparecen directamente en tu chat de Slack o Teams",
+		benefit: "Auto organizada",
 		details: [
-			"Aprueba o ajusta",
-			"Adjunta archivos si hace falta"
+			"Hilo en curso → misma conversación",
+			"Nuevo tema → nuevo hilo"
 		]
 	},
 	"4": {
-		title: "Envía sin cambiar",
-		desc: "Entrega como email real",
-		benefit: "Todo desde el chat",
+		title: "Mantén la conversación",
+		desc: "Responde directamente desde el chat, Tredly se encarga del resto automáticamente",
+		benefit: "Flujo continuo",
 		details: [
+			"Escribe en Slack/Teams",
 			"Tredly envía como email",
-			"No salgas del chat"
+			"No salgas de la aplicación de chat"
 		]
 	}
 };

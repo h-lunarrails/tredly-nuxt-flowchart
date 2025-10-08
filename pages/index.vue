@@ -18,30 +18,30 @@
         <div class="hidden lg:grid lg:grid-cols-[1fr_auto_1fr_auto_1fr_auto_1fr] lg:gap-6 lg:items-stretch">
           <CompactFlowchartStep
             number="1"
-            title="Start in Slack/Teams"
-            description="Open your chat app and interact with Tredly like a teammate"
+            :title="$t('steps.1.title')"
+            :description="$t('steps.1.desc')"
             icon-color="bg-blue-500"
-             :benefit="$t('steps.1.benefit')"
+            :benefit="$t('steps.1.benefit')"
           >
             <template #icon>
               <MessageSquare class="w-6 h-6" />
             </template>
           </CompactFlowchartStep>
-          
+
           <div class="flex items-center justify-center">
             <ArrowRight class="w-8 h-8 text-blue-400" :stroke-width="2.5" />
           </div>
 
           <CompactFlowchartStep
             number="2"
-            title="Compose Message"
-            description="AI drafts polished, professional emails for you to review"
+            :title="$t('steps.2.title')"
+            :description="$t('steps.2.desc')"
             icon-color="bg-purple-500"
-             :benefit="$t('steps.2.benefit')"
+            :benefit="$t('steps.2.benefit')"
             :details="[
-              'Tell Tredly what to say',
-              'Review & approve draft',
-              'Send automatically'
+              $t('steps.2.details.0'),
+              $t('steps.2.details.1'),
+              $t('steps.2.details.2')
             ]"
           >
             <template #icon>
@@ -55,13 +55,13 @@
 
           <CompactFlowchartStep
             number="3"
-            title="Receive Replies"
-            description="Incoming emails appear directly in your Slack or Teams chat"
+            :title="$t('steps.3.title')"
+            :description="$t('steps.3.desc')"
             icon-color="bg-green-500"
-            benefit="Auto-organized"
+            :benefit="$t('steps.3.benefit')"
             :details="[
-              'Ongoing thread → same conversation',
-              'New topic → new thread'
+              $t('steps.3.details.0'),
+              $t('steps.3.details.1')
             ]"
           >
             <template #icon>
@@ -75,14 +75,14 @@
 
           <CompactFlowchartStep
             number="4"
-            title="Keep the Conversation Going"
-            description="Reply directly in chat, Tredly handles the rest automatically"
+            :title="$t('steps.4.title')"
+            :description="$t('steps.4.desc')"
             icon-color="bg-orange-500"
-            benefit="Seamless flow"
+            :benefit="$t('steps.4.benefit')"
             :details="[
-              'Type in Slack/Teams',
               $t('steps.4.details.0'),
-              $t('steps.4.details.1')
+              $t('steps.4.details.1'),
+              $t('steps.4.details.2')
             ]"
           >
             <template #icon>
@@ -95,30 +95,30 @@
         <div class="lg:hidden space-y-6">
           <CompactFlowchartStep
             number="1"
-            title="Start in Slack/Teams"
-            description="Open your chat app and interact with Tredly like a teammate"
+            :title="$t('steps.1.title')"
+            :description="$t('steps.1.desc')"
             icon-color="bg-blue-500"
-             :benefit="$t('steps.1.benefit')"
+            :benefit="$t('steps.1.benefit')"
           >
             <template #icon>
               <MessageSquare class="w-6 h-6" />
             </template>
           </CompactFlowchartStep>
-          
+
           <div class="flex justify-center">
             <ArrowDown class="w-8 h-8 text-blue-400" :stroke-width="2.5" />
           </div>
 
           <CompactFlowchartStep
             number="2"
-            title="Compose Message"
-            description="AI drafts polished, professional emails for you to review"
+            :title="$t('steps.2.title')"
+            :description="$t('steps.2.desc')"
             icon-color="bg-purple-500"
-             :benefit="$t('steps.2.benefit')"
+            :benefit="$t('steps.2.benefit')"
             :details="[
-              'Tell Tredly what to say',
-              'Review & approve draft',
-              'Send automatically'
+              $t('steps.2.details.0'),
+              $t('steps.2.details.1'),
+              $t('steps.2.details.2')
             ]"
           >
             <template #icon>
@@ -132,13 +132,13 @@
 
           <CompactFlowchartStep
             number="3"
-            title="Receive Replies"
-            description="Incoming emails appear directly in your Slack or Teams chat"
+            :title="$t('steps.3.title')"
+            :description="$t('steps.3.desc')"
             icon-color="bg-green-500"
-            benefit="Auto-organized"
+            :benefit="$t('steps.3.benefit')"
             :details="[
-              'Ongoing thread → same conversation',
-              'New topic → new thread'
+              $t('steps.3.details.0'),
+              $t('steps.3.details.1')
             ]"
           >
             <template #icon>
@@ -152,14 +152,14 @@
 
           <CompactFlowchartStep
             number="4"
-            title="Keep the Conversation Going"
-            description="Reply directly in chat, Tredly handles the rest automatically"
+            :title="$t('steps.4.title')"
+            :description="$t('steps.4.desc')"
             icon-color="bg-orange-500"
-            benefit="Seamless flow"
+            :benefit="$t('steps.4.benefit')"
             :details="[
-              'Type in Slack/Teams',
               $t('steps.4.details.0'),
-              $t('steps.4.details.1')
+              $t('steps.4.details.1'),
+              $t('steps.4.details.2')
             ]"
           >
             <template #icon>
