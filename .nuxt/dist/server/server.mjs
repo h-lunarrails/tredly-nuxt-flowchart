@@ -1,0 +1,1 @@
+export { default } from "file:///Users/henrique/Downloads/tredly-nuxt4-port/node_modules/@nuxt/vite-builder/dist/runtime/vite-node.mjs"
